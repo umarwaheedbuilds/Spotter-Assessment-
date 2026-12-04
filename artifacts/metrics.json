@@ -1,0 +1,567 @@
+{
+  "label_errors_flagged": 677,
+  "backtest": {
+    "Fold 1: train Jan-Feb, test Mar-Apr": {
+      "train_rows": 9255,
+      "test_rows": 9855,
+      "models": {
+        "Baseline: equipment $/mile x distance": {
+          "all_rows": {
+            "n": 9855,
+            "mae": 191.0564106781519,
+            "rmse": 558.8300761492778,
+            "mape": 10.728382712894605,
+            "median_ape": 6.802491688299087,
+            "bias_pct": -6.152940290315008,
+            "r2": 0.8540273858274497
+          },
+          "excluding_label_errors": {
+            "n": 9718,
+            "mae": 149.60051565082054,
+            "rmse": 191.76183124091787,
+            "mape": 8.526574745005577,
+            "median_ape": 6.6680112802062625,
+            "bias_pct": -6.275791169733296,
+            "r2": 0.9800453759081399
+          }
+        },
+        "Linear regression on log(rate)": {
+          "all_rows": {
+            "n": 9855,
+            "mae": 203.0388333700251,
+            "rmse": 602.7312353442616,
+            "mape": 10.207084376204326,
+            "median_ape": 2.089177617239734,
+            "bias_pct": -4.404383436468353,
+            "r2": 0.8301915728894477
+          },
+          "excluding_label_errors": {
+            "n": 9718,
+            "mae": 161.87594221552814,
+            "rmse": 293.4167216754533,
+            "mape": 7.995594466712526,
+            "median_ape": 2.0143193452819133,
+            "bias_pct": -4.514611242677444,
+            "r2": 0.9532814951918669
+          }
+        },
+        "LightGBM, raw labels": {
+          "all_rows": {
+            "n": 9855,
+            "mae": 197.7605558515421,
+            "rmse": 580.2414694207614,
+            "mape": 9.02656466674079,
+            "median_ape": 5.0394110523702595,
+            "bias_pct": -1.5573429728889678,
+            "r2": 0.8426273091136012
+          },
+          "excluding_label_errors": {
+            "n": 9718,
+            "mae": 156.60130126112597,
+            "rmse": 249.2000715253103,
+            "mape": 6.68288410603545,
+            "median_ape": 4.956335790020574,
+            "bias_pct": -1.7116659100441065,
+            "r2": 0.966301114387415
+          }
+        },
+        "LightGBM, label errors removed": {
+          "all_rows": {
+            "n": 9855,
+            "mae": 152.34422913815902,
+            "rmse": 555.6102166315115,
+            "mape": 7.448532045065822,
+            "median_ape": 2.516527955034731,
+            "bias_pct": -2.6387256696155,
+            "r2": 0.8557046658404452
+          },
+          "excluding_label_errors": {
+            "n": 9718,
+            "mae": 110.57139986636116,
+            "rmse": 174.42066085462798,
+            "mape": 5.137946108616047,
+            "median_ape": 2.4519427933806135,
+            "bias_pct": -2.7799443500969048,
+            "r2": 0.9834912166024945
+          }
+        },
+        "Final: LightGBM + trend/market offset": {
+          "all_rows": {
+            "n": 9855,
+            "mae": 147.59979062249764,
+            "rmse": 553.5450795836376,
+            "mape": 6.987634063322055,
+            "median_ape": 2.245278660854891,
+            "bias_pct": -1.0946444057142939,
+            "r2": 0.8567753295377322
+          },
+          "excluding_label_errors": {
+            "n": 9718,
+            "mae": 105.71101408157456,
+            "rmse": 172.99205409037023,
+            "mape": 4.6285925077690555,
+            "median_ape": 2.1901275428111386,
+            "bias_pct": -1.2370489117635746,
+            "r2": 0.9837605421959055
+          }
+        }
+      }
+    },
+    "Fold 2: train Jan-Apr, test May-Jun": {
+      "train_rows": 19110,
+      "test_rows": 9696,
+      "models": {
+        "Baseline: equipment $/mile x distance": {
+          "all_rows": {
+            "n": 9696,
+            "mae": 206.18429434903717,
+            "rmse": 654.1803110446749,
+            "mape": 11.011408696752383,
+            "median_ape": 7.046453156517682,
+            "bias_pct": -7.540971234318938,
+            "r2": 0.8211934093561306
+          },
+          "excluding_label_errors": {
+            "n": 9571,
+            "mae": 153.75178285966655,
+            "rmse": 188.51644000478916,
+            "mape": 8.938769111817349,
+            "median_ape": 6.960204798219525,
+            "bias_pct": -7.554444132906764,
+            "r2": 0.9819166232579265
+          }
+        },
+        "Linear regression on log(rate)": {
+          "all_rows": {
+            "n": 9696,
+            "mae": 110.96852167911398,
+            "rmse": 631.0985650783476,
+            "mape": 4.886874582309798,
+            "median_ape": 2.2936787469676543,
+            "bias_pct": -0.3636963399626754,
+            "r2": 0.8335886399721577
+          },
+          "excluding_label_errors": {
+            "n": 9571,
+            "mae": 57.34721173475638,
+            "rmse": 77.10111516128131,
+            "mape": 2.6184451918127754,
+            "median_ape": 2.257292480180867,
+            "bias_pct": -0.36290976494868055,
+            "r2": 0.9969751601228968
+          }
+        },
+        "LightGBM, raw labels": {
+          "all_rows": {
+            "n": 9696,
+            "mae": 146.49875016954172,
+            "rmse": 644.1695527931274,
+            "mape": 6.451058590021323,
+            "median_ape": 3.1995632899747397,
+            "bias_pct": -0.6538633651199538,
+            "r2": 0.8266240028507257
+          },
+          "excluding_label_errors": {
+            "n": 9571,
+            "mae": 93.31003648612909,
+            "rmse": 138.97108041022435,
+            "mape": 4.205071249510771,
+            "median_ape": 3.156811304995285,
+            "bias_pct": -0.6538537395725365,
+            "r2": 0.9901727967491359
+          }
+        },
+        "LightGBM, label errors removed": {
+          "all_rows": {
+            "n": 9696,
+            "mae": 93.67183404781294,
+            "rmse": 630.0012852626594,
+            "mape": 3.964170164763662,
+            "median_ape": 1.4469820983241164,
+            "bias_pct": -1.2556706812913785,
+            "r2": 0.8341668098334911
+          },
+          "excluding_label_errors": {
+            "n": 9571,
+            "mae": 39.856825534571996,
+            "rmse": 58.56865695597906,
+            "mape": 1.6980277073230083,
+            "median_ape": 1.4250446780679427,
+            "bias_pct": -1.258708060788851,
+            "r2": 0.9982545331654765
+          }
+        },
+        "Final: LightGBM + trend/market offset": {
+          "all_rows": {
+            "n": 9696,
+            "mae": 86.91243065183443,
+            "rmse": 625.9811159267931,
+            "mape": 3.7235834980433937,
+            "median_ape": 1.2229244814036018,
+            "bias_pct": 0.35836068774525054,
+            "r2": 0.836276489345437
+          },
+          "excluding_label_errors": {
+            "n": 9571,
+            "mae": 33.110233179501535,
+            "rmse": 48.08248390778555,
+            "mape": 1.4264718229119415,
+            "median_ape": 1.2003721685485758,
+            "bias_pct": 0.356195347940675,
+            "r2": 0.9988236004207486
+          }
+        }
+      }
+    },
+    "Fold 3: train Jan-Jun, test Jul-Aug": {
+      "train_rows": 28806,
+      "test_rows": 9671,
+      "models": {
+        "Baseline: equipment $/mile x distance": {
+          "all_rows": {
+            "n": 9671,
+            "mae": 222.7312102524866,
+            "rmse": 662.874707071885,
+            "mape": 10.105531489609128,
+            "median_ape": 6.699325989532114,
+            "bias_pct": -2.1061374897300627,
+            "r2": 0.8022426352385149
+          },
+          "excluding_label_errors": {
+            "n": 9538,
+            "mae": 172.32568745876034,
+            "rmse": 254.9708934374014,
+            "mape": 7.959221829357645,
+            "median_ape": 6.578549927798141,
+            "bias_pct": -2.084154536787782,
+            "r2": 0.9639866513602547
+          }
+        },
+        "Linear regression on log(rate)": {
+          "all_rows": {
+            "n": 9671,
+            "mae": 120.14547249313487,
+            "rmse": 623.0924114319735,
+            "mape": 5.387526262529801,
+            "median_ape": 2.609732370757495,
+            "bias_pct": 1.7824160085134524,
+            "r2": 0.8252670963518034
+          },
+          "excluding_label_errors": {
+            "n": 9538,
+            "mae": 68.3125088114546,
+            "rmse": 95.86699335051351,
+            "mape": 3.083746997115765,
+            "median_ape": 2.576390485876442,
+            "bias_pct": 1.8006962744068007,
+            "r2": 0.9949087958999575
+          }
+        },
+        "LightGBM, raw labels": {
+          "all_rows": {
+            "n": 9671,
+            "mae": 135.6351079298875,
+            "rmse": 631.5033320262753,
+            "mape": 6.062851910455596,
+            "median_ape": 3.1524679870621735,
+            "bias_pct": -2.4339395499938994,
+            "r2": 0.8205179329491009
+          },
+          "excluding_label_errors": {
+            "n": 9538,
+            "mae": 84.154846808355,
+            "rmse": 120.75441433547323,
+            "mape": 3.8881906603302907,
+            "median_ape": 3.1023596779832805,
+            "bias_pct": -2.403985949878258,
+            "r2": 0.9919222887297804
+          }
+        },
+        "LightGBM, label errors removed": {
+          "all_rows": {
+            "n": 9671,
+            "mae": 113.77509558164495,
+            "rmse": 624.4489829770408,
+            "mape": 5.128035328990772,
+            "median_ape": 2.0905505986998234,
+            "bias_pct": -2.065497631795352,
+            "r2": 0.824505425321494
+          },
+          "excluding_label_errors": {
+            "n": 9538,
+            "mae": 62.056941593508974,
+            "rmse": 90.0469851859175,
+            "mape": 2.932167472692305,
+            "median_ape": 2.056442496720269,
+            "bias_pct": -2.0379587511226864,
+            "r2": 0.9955081975478289
+          }
+        },
+        "Final: LightGBM + trend/market offset": {
+          "all_rows": {
+            "n": 9671,
+            "mae": 123.8508313968777,
+            "rmse": 622.5553335361005,
+            "mape": 5.201369863533518,
+            "median_ape": 2.32072171075846,
+            "bias_pct": 2.096377014297553,
+            "r2": 0.8255681904859258
+          },
+          "excluding_label_errors": {
+            "n": 9538,
+            "mae": 72.2704467465098,
+            "rmse": 111.66099810573479,
+            "mape": 2.906181950935821,
+            "median_ape": 2.284983229727228,
+            "bias_pct": 2.1234410468390563,
+            "r2": 0.993093066017337
+          }
+        }
+      }
+    },
+    "Holdout: train Jan-Aug, test Sep-Oct": {
+      "train_rows": 38477,
+      "test_rows": 9523,
+      "models": {
+        "Baseline: equipment $/mile x distance": {
+          "all_rows": {
+            "n": 9523,
+            "mae": 229.09657316845033,
+            "rmse": 670.6599545300177,
+            "mape": 10.487418950668491,
+            "median_ape": 6.801434855590214,
+            "bias_pct": -2.229421277137693,
+            "r2": 0.8068628254206316
+          },
+          "excluding_label_errors": {
+            "n": 9379,
+            "mae": 175.10443951707532,
+            "rmse": 258.1733233596045,
+            "mape": 8.090814400839884,
+            "median_ape": 6.668525371482886,
+            "bias_pct": -2.2316142411639026,
+            "r2": 0.9647576918813044
+          }
+        },
+        "Linear regression on log(rate)": {
+          "all_rows": {
+            "n": 9523,
+            "mae": 114.02506836669643,
+            "rmse": 633.9135800546942,
+            "mape": 5.2212025405931906,
+            "median_ape": 2.357273322959785,
+            "bias_pct": -0.927051950582498,
+            "r2": 0.8274475084476594
+          },
+          "excluding_label_errors": {
+            "n": 9379,
+            "mae": 58.17819844719701,
+            "rmse": 78.69980263293257,
+            "mape": 2.715844217245913,
+            "median_ape": 2.3231403678880413,
+            "bias_pct": -0.9318844271871679,
+            "r2": 0.996725168948144
+          }
+        },
+        "LightGBM, raw labels": {
+          "all_rows": {
+            "n": 9523,
+            "mae": 138.45682913697124,
+            "rmse": 640.6725705452693,
+            "mape": 6.030527262502632,
+            "median_ape": 3.1553632640955143,
+            "bias_pct": -2.7098946273242452,
+            "r2": 0.8237482714660587
+          },
+          "excluding_label_errors": {
+            "n": 9379,
+            "mae": 83.15066398385682,
+            "rmse": 120.11923644343736,
+            "mape": 3.580584336208128,
+            "median_ape": 3.1134595759007375,
+            "bias_pct": -2.7189291981877495,
+            "r2": 0.9923710153859201
+          }
+        },
+        "LightGBM, label errors removed": {
+          "all_rows": {
+            "n": 9523,
+            "mae": 112.18411840328133,
+            "rmse": 634.9108248768252,
+            "mape": 4.937007969288058,
+            "median_ape": 2.360017098426223,
+            "bias_pct": -2.4019365282458685,
+            "r2": 0.8269041775073178
+          },
+          "excluding_label_errors": {
+            "n": 9379,
+            "mae": 56.37387474423177,
+            "rmse": 74.57950904850662,
+            "mape": 2.4765145634209516,
+            "median_ape": 2.324499589400837,
+            "bias_pct": -2.4036256805581466,
+            "r2": 0.9970590973175618
+          }
+        },
+        "Final: LightGBM + trend/market offset": {
+          "all_rows": {
+            "n": 9523,
+            "mae": 85.2977741224617,
+            "rmse": 628.3314691413484,
+            "mape": 3.8380958174151263,
+            "median_ape": 1.1029876469929347,
+            "bias_pct": -0.2630698836324594,
+            "r2": 0.8304730509684913
+          },
+          "excluding_label_errors": {
+            "n": 9379,
+            "mae": 29.119787761645306,
+            "rmse": 41.28367819827421,
+            "mape": 1.306546299140453,
+            "median_ape": 1.0800460758218065,
+            "bias_pct": -0.2645163343043165,
+            "r2": 0.9990988473140195
+          }
+        }
+      }
+    }
+  },
+  "backtest_mean_mape_excluding_label_errors": {
+    "Baseline: equipment $/mile x distance": 8.378845021755113,
+    "Linear regression on log(rate)": 4.103407718221745,
+    "LightGBM, raw labels": 4.58918258802116,
+    "LightGBM, label errors removed": 3.061163963013078,
+    "Final: LightGBM + trend/market offset": 2.566948145189318
+  },
+  "backtest_mean_mae_all_rows": {
+    "Baseline: equipment $/mile x distance": 212.26712211203147,
+    "Linear regression on log(rate)": 137.0444739772426,
+    "LightGBM, raw labels": 154.58781077198563,
+    "LightGBM, label errors removed": 117.99381929272457,
+    "Final: LightGBM + trend/market offset": 110.91520669841786
+  },
+  "random_kfold_final_model": {
+    "all_rows": {
+      "n": 48000,
+      "mae": 77.42136854901223,
+      "rmse": 589.1206676725044,
+      "mape": 3.592247261724782,
+      "median_ape": 1.0019843281446086,
+      "bias_pct": 0.021901918215497754,
+      "r2": 0.8429305633509453
+    },
+    "excluding_label_errors": {
+      "n": 47323,
+      "mae": 27.140201912837956,
+      "rmse": 39.360701392467504,
+      "mape": 1.2069311989192424,
+      "median_ape": 0.9846055342523953,
+      "bias_pct": -0.0013145992284555037,
+      "r2": 0.9991545268905679
+    }
+  },
+  "unseen_city_check": {
+    "held_out_cities": [
+      "Bakersfield",
+      "Hartford",
+      "Memphis",
+      "New York",
+      "San Antonio",
+      "Toledo",
+      "Tulsa",
+      "Washington"
+    ],
+    "loads touching a held-out city": {
+      "all_rows": {
+        "n": 2516,
+        "mae": 93.09812058509576,
+        "rmse": 661.0051571830799,
+        "mape": 4.060994991576124,
+        "median_ape": 1.234173506849175,
+        "bias_pct": -0.3619354248745077,
+        "r2": 0.8235827498341539
+      },
+      "excluding_label_errors": {
+        "n": 2477,
+        "mae": 34.0412357650822,
+        "rmse": 49.23522343204868,
+        "mape": 1.5408520849749237,
+        "median_ape": 1.2155953435727986,
+        "bias_pct": -0.434323516208358,
+        "r2": 0.9987786444392839
+      }
+    },
+    "loads between seen cities": {
+      "all_rows": {
+        "n": 7007,
+        "mae": 84.54231850313681,
+        "rmse": 616.373278272531,
+        "mape": 3.8717731726079436,
+        "median_ape": 1.1221126199864457,
+        "bias_pct": -0.3588027520630562,
+        "r2": 0.8328756586842893
+      },
+      "excluding_label_errors": {
+        "n": 6902,
+        "mae": 29.41819627730768,
+        "rmse": 41.66679303880324,
+        "mape": 1.3429464906124633,
+        "median_ape": 1.1062596838499732,
+        "bias_pct": -0.3336980131429058,
+        "r2": 0.9990642415370693
+      }
+    }
+  },
+  "final_model": {
+    "training_rows": 48000,
+    "label_errors_removed": 677,
+    "trend_per_year_pct": 7.6337364031671795,
+    "market_index_elasticity": 0.15401803126652208,
+    "features": [
+      "distance",
+      "log_distance",
+      "haversine_miles",
+      "circuity",
+      "pickup_lat",
+      "pickup_lon",
+      "delivery_lat",
+      "delivery_lon",
+      "delta_lat",
+      "delta_lon",
+      "bearing_sin",
+      "bearing_cos",
+      "equipment_code",
+      "weight",
+      "weight_missing",
+      "weight_at_cap",
+      "market_index",
+      "market_index_daily",
+      "quote_signal",
+      "quote_signal_daily",
+      "days_to_quarter_end"
+    ],
+    "feature_importance_gain_share": {
+      "distance": 0.6998,
+      "log_distance": 0.1926,
+      "haversine_miles": 0.0975,
+      "equipment_code": 0.0063,
+      "weight": 0.0014,
+      "quote_signal": 0.0007,
+      "pickup_lat": 0.0004,
+      "delivery_lon": 0.0003,
+      "pickup_lon": 0.0003,
+      "delivery_lat": 0.0003,
+      "days_to_quarter_end": 0.0002,
+      "circuity": 0.0001,
+      "quote_signal_daily": 0.0001,
+      "bearing_cos": 0.0,
+      "bearing_sin": 0.0,
+      "delta_lon": 0.0,
+      "delta_lat": 0.0,
+      "market_index": 0.0,
+      "weight_at_cap": 0.0,
+      "weight_missing": 0.0,
+      "market_index_daily": 0.0
+    }
+  }
+}
